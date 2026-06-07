@@ -1,0 +1,28 @@
+# Secretos
+.env
+crypto/keys/
+
+# Base de datos
+*.db
+
+# Binarios compilados
+checksec/license_helper_insecure
+checksec/license_helper_insecure.exe
+checksec/license_helper_secure
+checksec/license_helper_secure.exe
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+
+# Exports generados
+crypto/exports/*.json
+crypto/exports/*.sig
+
+# IDE
+.vscode/
+.idea/

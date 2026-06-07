@@ -1,0 +1,7 @@
+flask
+PyJWT
+bcrypt
+cryptography
+python-dotenv
+pytest
+requests
